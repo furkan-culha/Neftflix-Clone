@@ -66,4 +66,8 @@ npm run dev
 
 ---
 
+## ⚖️ Lisans
+
+Bu proje eğitim ve kişisel gelişim amacıyla geliştirilmiştir.
+
 ⭐ Projeyi beğendiysen GitHub üzerinden yıldız vermeyi unutma!
